@@ -4,9 +4,6 @@ Setup, local development, deployment, testing and code layout. For what the proj
 
 ## Tech stack
 
-Live site: https://prc-coral.vercel.app
-
-
 React 18 + Vite 6 + TypeScript, Tailwind CSS, Recharts, ExcelJS, Vitest, Playwright, and a Vercel serverless function (`api/chat.ts`, Node.js) for Gemini.
 
 ## Setup

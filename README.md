@@ -1,7 +1,5 @@
 # P6 Multi-Project Resource Allocator
 
-**Live app:** https://prc-coral.vercel.app (click **Load sample data** to try it)
-
 A web app that reads Primavera P6 schedules from several construction projects. It finds the days when those projects need more crew or equipment than the company actually has, and proposes a revised plan that fixes the clash. Every proposed change respects the schedule logic, keeps activity durations as they are, and states its cost and its effect on each deadline. An AI assistant then explains the plan in plain English.
 
 > **One line:** P6 levels one project at a time. This tool levels **all the company's projects together**, against **one shared pool** of crews and machines.
